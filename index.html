@@ -1,12 +1,131 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <title>Poojitha Cloud Portfolio</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Poojitha | Cloud Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #ffffff;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(12px);
+            border-radius: 16px;
+            padding: 40px;
+            max-width: 420px;
+            width: 90%;
+            text-align: center;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+        }
+
+        .badge {
+            display: inline-block;
+            padding: 6px 14px;
+            border-radius: 20px;
+            background: #00e5ff;
+            color: #002b36;
+            font-size: 12px;
+            font-weight: 600;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            font-size: 28px;
+            margin-bottom: 10px;
+        }
+
+        h2 {
+            font-size: 18px;
+            font-weight: 400;
+            opacity: 0.85;
+            margin-bottom: 25px;
+        }
+
+        p {
+            font-size: 15px;
+            line-height: 1.6;
+            opacity: 0.9;
+            margin-bottom: 25px;
+        }
+
+        .stack {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 30px;
+        }
+
+        .stack span {
+            padding: 8px 14px;
+            border-radius: 8px;
+            background: rgba(255, 255, 255, 0.15);
+            font-size: 13px;
+        }
+
+        .cta {
+            display: inline-block;
+            padding: 14px 28px;
+            border-radius: 30px;
+            background: #00e5ff;
+            color: #002b36;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        .cta:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(0, 229, 255, 0.4);
+        }
+
+        footer {
+            margin-top: 20px;
+            font-size: 12px;
+            opacity: 0.6;
+        }
+    </style>
 </head>
+
 <body>
-    <h1>CI/CD Deployment Successful  by POOJITHA</h1>
-    <p>Name: Poojitha Reddy Dandu</p>
-    <p>Deployed using GitHub Actions + Terraform + AWS</p>
-    <button>Cloud Engineer in Progress</button>
+    <div class="card">
+        <div class="badge">CI/CD DEPLOYMENT SUCCESSFUL</div>
+
+        <h1>Poojitha Reddy Dandu</h1>
+        <h2>Cloud Engineer in Progress ☁️</h2>
+
+        <p>
+            This portfolio is automatically deployed using a secure CI/CD pipeline 
+            with Infrastructure as Code and cloud-native DevOps practices.
+        </p>
+
+        <div class="stack">
+            <span>AWS S3</span>
+            <span>Terraform</span>
+            <span>GitHub Actions</span>
+            <span>OIDC</span>
+        </div>
+
+        <a href="#" class="cta">🚀 Deployed via CI/CD</a>
+
+        <footer>
+            Built with ❤️ on AWS
+        </footer>
+    </div>
 </body>
 </html>
